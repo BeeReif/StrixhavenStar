@@ -102,10 +102,15 @@ export const PARTY: Club = {
     location: DORMS_SILV
 }
 
-export const BAND: Club = {
-    name: "Ray's Band",
-    shortName: "Ray's Band",
+export const HEAT_WAVE: Club = {
+    name: "Heat Wave",
+    shortName: "Heat Have",
     location: DRAGONSBREATH
+}
+
+export const PCS: Club = {
+    name: "Player Characters",
+    shortName: "PCs"
 }
 
 export const CLUBS: Club[] = [
@@ -124,7 +129,8 @@ export const CLUBS: Club[] = [
     STAR,
     FAITH,
     PARTY,
-    BAND
+    HEAT_WAVE,
+    PCS
 ].sort((a,b) => a.shortName.localeCompare(b.shortName)) as Club[]
 
 export function getClubByShortName(name: string) : Club | undefined {

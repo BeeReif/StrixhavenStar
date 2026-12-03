@@ -704,15 +704,16 @@ She sometimes makes her way to the Cultivarium when she finds the Fen and the Bo
         `and they make a point to relate as much as they can with students who are still finding their way forward.`
     ],
     [
-        "Arsene", `Gay`
+        "Arsene", `Arsene is nothing if not singularly minded. His current mind is dictated by his past-- a curse, placed on him by a creature in the Feywilds as punishment for eating fruit from a sacred tree. When the tree dies, so too will he. But where many would see a doomed fate, Arsene sees opportunity-- should he study hard enough here at Strixhaven, and unlock the secret to making the tree immortal, he would gain immortality in kind. Thus, he studies Quandrix magicks-- of time and energy, hoping to get to the 'root' of the problem. As a result of his interest in plants, by necessity or otherwise, he's in the Horticulture club. 
+
+Outside of studying as if his life depends on it (because it does), Arsene's curse is not his only enchantment. Thoroughly entrenched in the party scene, Arsene finds himself enamored not only by its many allures, but by Felix himself, who carries Arsene's complete loyalty and devotion wound around his well-manicured pinky finger. The idea of true immortality is too tempting an opportunity to pass up-- but the guaranteed promise of eternal un-life under Felix's wing when given in their honeyed, hypnotic tone, at times sounds even sweeter.`
     ],
     [
         "Alexis", `Alexis began her tenure at Strixhaven University with well-defined goals and the drive to master her craft. Joining Quandrix was the next step in a carefully composed plan that she’s held for many years. Her ambitions have always included the planes of existence not so far from the Material—those planes that layer but have diverged near unrecognizably given time and independence. The realm of possibility that Quandrix explores would allow her to answer the questions she has about these places in terms of fate and circumstance. In understanding the prime equation that defines life’s rhythm, she may find the truth she seeks.
 
 With her ambition comes a taste for superiority that she satisfies by sharpening her skills. She networks with students and runs a business within the bounds of Professor Jianhua’s Young Entrepreneur’s Club, and outside of that hobby can often be found studying with her friends on Central Campus when she’s not busy at the Stadium practicing with the Mage Tower team.
 
-Alexis has not changed very much since her first year. Back then, she was determined to achieve greatness, and with each passing lesson she learns she becomes closer to realizing her ultimate goals. The air of pride and the feeling that she knows more than she should only grow stronger as she gains more power—and the years have sharpened her wit. However, the knowledge that she’s nearing the end of her Strixhaven days leads her to a more…encouraging dynamic with many of the Quandrix underclassmen. In some strange way, she feels secure enough in her power and passion to pass the torch. 
-`
+Alexis has not changed very much since her first year. Back then, she was determined to achieve greatness, and with each passing lesson she learns she becomes closer to realizing her ultimate goals. The air of pride and the feeling that she knows more than she should only grow stronger as she gains more power—and the years have sharpened her wit. However, the knowledge that she’s nearing the end of her Strixhaven days leads her to a more…encouraging dynamic with many of the Quandrix underclassmen. In some strange way, she feels secure enough in her power and passion to pass the torch.`
     ],
     [
         "Jasmine", `Jasmine often insists that she has led a remarkably normal life. The youngest (and only) daughter of the Bennett family, before her life at Strixhaven she did plenty of railing against the norms of her small, idyllic hometown and the expectations of her parents and older brothers, the stewards of the family business she was too young and too…girl…to take on herself. When she talks about home, she paints a simple picture over the backdrop of her family’s orchards—that time she set the horses free to graze on the fruits they could reach and ran among them, hair ablaze in the sunlight, and countless other memories of troublemaking—inconvenient for her family, but ultimately harmless.
@@ -720,5 +721,25 @@ Alexis has not changed very much since her first year. Back then, she was determ
 This harmlessness can make her seem out of place in Strixhaven. The question of why she is actually here is one subtly asked by many of her peers. She doesn’t seem a particularly skilled spellcaster, she’s not really ambitious, and when asked why she chose Lorehold, she speaks noncommittally about her background in business despite having no role in managing the Bennett’s estate. All that aside, she does what she must to get by—she studies at the Biblioplex nearly every day, visits the Firejolt after sundown for quick fixes, and tries to give good advice as Lorehold’s RA, mainly about staying out of trouble. Despite that, she gets messy at Felix’s parties on the blissful nights she has no responsibilities. 
 
 Jasmine has found some fair-weather friends to guide her along—she gets along well with Zoey, her roommate, and makes appearances every now and then in her clique of girlbosses, even if she feels like the odd one out. She’s also found companionship in Dusty—she grows more fond of them the more she learns about them. But when it comes to facts about herself, she easily fades into the background—she’s just a country girl, after all, and one who likes to have fun. There’s little else to know.`
+    ],
+    [
+        "Elowen", `Elowen has made her way to Strixhaven from her childhood home just outside a port city, watching the ships and sailors pass from where she was raised beneath the waves. A siren, she caused quite a stir with her voice and beauty, garnering plenty of attention from the passing sailors-- and to gain more control over her powers to avoid catastrophe, she's come to Strixhaven as a Prismari student, seeking to hone and fine-tune her voice. 
+
+A self-proclaimed fun loving girl's girl, Elowen frequents places around campus where there's action! She often attends Felix's parties, or hangs out in the Bow's End tavern with friends, notably Ray, Shaw, and Evander. Outside of that, she's most often sighted at the Rose Stage, so she can practice singing one of 4 songs she knows. Notably, she is NOT sighted in the Consularium or the Gray Room designed for practicing.
+
+Elowen was a part of Zoey's clique, but after continuing to associate with Felix after their conflict with Zoey and being judged harshly for her messy party habits, she's been made a pariah from the group. Regardless, she's still a cheerleader and an extrovert, and is quick to try and make friends around campus with anyone who looks her way, or help out if anyone finds themselves in need. 
+Important Connections.`
+    ],
+    [
+        "Petra", `Petra, an astral elf, is something of an anomaly on Strixhaven campus. He's come from the Astral Plane-- stepping out of a plane where time doesn't exist to further his arcane understandings as a Chronurgy wizard. Suitably, he's a diligent Quandrix student, hard at work studying the laws of physics and matter in order to build his understandings of time.
+
+Just as coldly studious as he seems, he's most often sighted around Quandrix campus-- in classrooms, practicing time-bending magicks in the Arithmodrome, inspecting the architecture of Marionette Hall, or at work around the Quandrix Dorms as the Resident Assistant. 
+
+There's only two exceptions to this. Firstly, in the evenings, he frequents the top of Sanctuary, using their telescope to look upwards instead of outwards. He first met Ray on such an evening, on a quiet night that quickly turned very loud. Secondly, he dips into the Firejolt very regularly to order his usual, and can be caught amongst the tides if it's particularly crowded.`
+    ],
+    [
+        "Zephyr", `Drifting to Strixhaven from her home on the misty coast, Zephyr is carrying the weight of the world on her shoulders. Growing up, her  home was constantly besieged by storms and hurricanes, wreacking chaos and destruction while it's people were rendered helpless. She's come to Strixhaven as a Quandrix student, hoping to understand the storm that rumbles within her and channel it to protect her home. 
+
+Despite her origins and powers, Zephyr's personality is surprisingly grounded. Level-headed and rational, Zephyr is rather introverted-- she's a clerk at the Biblioplex and can often be seen studying there even when off duty. She tends to practice her spellcasting in the Cultivarium, but outside of her studies, tends to keep to herself. However, in a stroke of luck as Hennie's first year roommate, Zephyr was adopted into the group of second-year girls including Hennie, Grace, and Jewel.`
     ]
 ])

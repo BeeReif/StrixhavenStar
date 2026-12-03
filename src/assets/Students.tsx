@@ -1,15 +1,15 @@
 import { Class, Club, Job, Location, School, Student } from "./Models"
-import { BOOK_CLUB, CHEER, DEAD_LANGUAGES, DEBATE, DRAGONCHESS, ENTREPRENEURS, FAITH, FINE_ARTS, HORTICULTURE, LIFTERS, MAGE_TOWER, PARTY, BAND, SILKBALL, SPARRING, STAR } from "./Clubs"
+import { BOOK_CLUB, CHEER, DEAD_LANGUAGES, DEBATE, DRAGONCHESS, ENTREPRENEURS, FAITH, FINE_ARTS, HORTICULTURE, LIFTERS, MAGE_TOWER, PARTY, HEAT_WAVE as HEAT_WAVE, SILKBALL, SPARRING, STAR, PCS } from "./Clubs"
 import { BARISTA, GROUNDS_DRAG, GROUNDS_FENS, LABS, LIBRARIAN, RA_LORE, RA_PRIS, RA_QUAN, RA_SILV, RA_WITH, TA_ROVINA, WAITER } from "./Jobs"
-import { ARITHMODROME, BIBLIOPLEX, BLISS_HALL, BOG, CAFE, COMMONS, CONSULARIUM, CULTIVARIUM, DORMS_COMMON, DORMS_LORE, DORMS_PRIS, DRAGONSBREATH, FENS, PILLARDROP, ROSE_STAGE, STADIUM, TAVERN, WHITERAVEN } from "./Locations"
+import { ARITHMODROME, BIBLIOPLEX, BLISS_HALL, BOG, CAFE, COMMONS, CONSULARIUM, CULTIVARIUM, DORMS_COMMON, DORMS_LORE, DORMS_PRIS, DORMS_QUAN, DORMS_SILV, DRAGONSBREATH, FENS, MARIONNETTE_HALL, OPUS, PILLARDROP, ROSE_STAGE, SANCTUARY, STADIUM, TAVERN, WHITERAVEN } from "./Locations"
 import Cass from "./images/people/Cass.png"
 import Dusty from "./images/people/Dusty.png"
 import Ace from "./images/people/Ace.png"
 import Alexis from "./images/people/Alexis.png"
 import Ariel from "./images/people/Ariel.png"
 import Arsene from "./images/people/Arsene.png"
-import Brilliance from "./images/people/Brilliance.png"
-import Brynn from "./images/people/Brynn.png"
+// import Brilliance from "./images/people/Brilliance.png"
+// import Brynn from "./images/people/Brynn.png"
 import Carrion from "./images/people/Carrion.png"
 import Cerise from "./images/people/Cerise.png"
 import Ciaran from "./images/people/Ciaran.png"
@@ -27,7 +27,7 @@ import Lux from "./images/people/Lux.png"
 import Page from "./images/people/Page.png"
 import Petra from "./images/people/Petra.png"
 import Pyre from "./images/people/Pyre.png"
-import Ramona from "./images/people/Ramona.png"
+// import Ramona from "./images/people/Ramona.png"
 import Ray from "./images/people/Ray.png"
 import Sasha from "./images/people/Sasha.png"
 import Shaw from "./images/people/Shaw.png"
@@ -44,6 +44,7 @@ import Zoey from "./images/people/Zoey.png"
 // import Elio from "./images/people/Elio.png"
 import Andy from "./images/people/Andy.png"
 import Elisa from "./images/people/Elisa.png"
+import Teri from "./images/people/Teri.png"
 
 
 export const STUDENTS: Student[] = [
@@ -55,7 +56,7 @@ export const STUDENTS: Student[] = [
         year: "4th",
         school: "Lorehold",
         jobs: [LIBRARIAN].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        clubs: [BOOK_CLUB, SPARRING, DRAGONCHESS].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [BOOK_CLUB, SPARRING, DRAGONCHESS, PCS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [BIBLIOPLEX, STADIUM, CAFE, FENS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         roommates: ["Dusty"].sort(),
         freshRoomies: ["Dusty"].sort(),
@@ -72,35 +73,37 @@ export const STUDENTS: Student[] = [
         name: 'Dusty Oleastro',
         shortName: "Dusty",
         pronouns: "Any",
+        appearance: {height: `5'6"`, eyes: "Blue", hair: "Fluffy Blonde", other: ["Goat Horns", "Hooves"]},
         year: "4th",
         school: "Lorehold",
         jobs: [],
-        clubs: [SPARRING, DEBATE, HORTICULTURE, BOOK_CLUB, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [SPARRING, DEBATE, HORTICULTURE, BOOK_CLUB, PARTY, PCS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [PILLARDROP, CULTIVARIUM, FENS, BOG].sort((a,b) => {return a.name.localeCompare(b.name)}),
         roommates: ["Cass"].sort(),
         freshRoomies: ["Cass"],
         image: Dusty,
         connections: [
-            {name: "Jasmine", relation: "Complicated, too scared"},
-            {name: "Sasha", relation: "Complicated, childhood friends, ate her out on a rock"},
-            {name: "Cass", relation: "Childhood friends"},
+            {name: "Cass", relation: "Childhood best friend"},
+            {name: "Jasmine", relation: "Frequent co-conspirator and companion"},
+            {name: "Sasha", relation: "Feral childhood friend who they lowkey ghosted"},
+            
         ],
         advisors: ["Mara", "Fiamma"],
     },
-    {
-        name: 'Ramona',
-        shortName: "Ramona",
-        pronouns: "She/Her",
-        year: "4th",
-        school: "Silverquill",
-        jobs: [LIBRARIAN].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        clubs: [FINE_ARTS, SILKBALL].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        frequents: [BIBLIOPLEX, TAVERN].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        roommates: ["Hildegard"],
-        freshRoomies: ["Pyre"].sort(),
-        image: Ramona,
-        advisors: ["Caladrius", "Caspian"]
-    },
+    // {
+    //     name: 'Ramona',
+    //     shortName: "Ramona",
+    //     pronouns: "She/Her",
+    //     year: "4th",
+    //     school: "Silverquill",
+    //     jobs: [LIBRARIAN].sort((a,b) => {return a.name.localeCompare(b.name)}),
+    //     clubs: [FINE_ARTS, SILKBALL].sort((a,b) => {return a.name.localeCompare(b.name)}),
+    //     frequents: [BIBLIOPLEX, TAVERN].sort((a,b) => {return a.name.localeCompare(b.name)}),
+    //     roommates: ["Hildegard"],
+    //     freshRoomies: ["Pyre"].sort(),
+    //     image: Ramona,
+    //     advisors: ["Caladrius", "Caspian"]
+    // },
     {
         name: 'Vivian Olenta',
         shortName: "Vi",
@@ -109,7 +112,7 @@ export const STUDENTS: Student[] = [
         year: "4th",
         school: "Witherbloom",
         jobs: [TA_ROVINA],
-        clubs: [SPARRING, SILKBALL, FAITH].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [SPARRING, SILKBALL, FAITH, PCS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [BOG, FENS, CULTIVARIUM].sort((a,b) => {return a.name.localeCompare(b.name)}),
         roommates: ["Farren"],
         freshRoomies: ["Zoey"].sort(),
@@ -171,15 +174,22 @@ export const STUDENTS: Student[] = [
         name: 'Pyre',
         shortName: "Pyre",
         pronouns: "She/Her",
+        appearance: {height: `5'8"`, eyes: "Magma", hair: "Magma", other: ["Dark skin"]},
         year: "4th",
         school: "Prismari",
         jobs: [],
-        clubs: [BOOK_CLUB, BAND, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        frequents: [TAVERN, CONSULARIUM].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [BOOK_CLUB, HEAT_WAVE, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        frequents: [TAVERN, CONSULARIUM, OPUS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         roommates: ["Evander"],
         freshRoomies: ["Ramona"].sort(),
         image: Pyre,
-        connections: [{name: "Glass", relation: "Brother"}]
+        connections: [
+            {name: "Glass", relation: "Earth Genasi brother"},
+            {name: "Ray", relation: "Protege and the bassist in her band"},
+            {name: "Shaw", relation: "Protege and the drummer in her band"},
+            {name: ["Zoey", "Alexis", "Carrion", "Jasmine"], relation: "In their friend group"},
+            {name: "Ramona", relation: "FWB who she is trying to coax out of her shell"}
+        ]
     },
     {
         name: 'Glass',
@@ -291,20 +301,20 @@ export const STUDENTS: Student[] = [
             {name: "Felix", relation: "Fucked despite her wariness of his views on Shaw and Hennie"}
         ]
     },
-    {
-        name: 'Brynn Alfyr',
-        shortName: "Brynn",
-        pronouns: "She/Her",
-        year: "3rd",
-        school: "Lorehold",
-        jobs: [],
-        clubs: [BOOK_CLUB, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        frequents: [BIBLIOPLEX].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        roommates: ["Ace"],
-        freshRoomies: ["Cyr", "Elowen"].sort(),
-        image: Brynn,
-        advisors: ["Akshaya", "Fiamma"]
-    },
+    // {
+    //     name: 'Brynn Alfyr',
+    //     shortName: "Brynn",
+    //     pronouns: "She/Her",
+    //     year: "3rd",
+    //     school: "Lorehold",
+    //     jobs: [],
+    //     clubs: [BOOK_CLUB, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
+    //     frequents: [BIBLIOPLEX].sort((a,b) => {return a.name.localeCompare(b.name)}),
+    //     roommates: ["Ace"],
+    //     freshRoomies: ["Cyr", "Elowen"].sort(),
+    //     image: Brynn,
+    //     advisors: ["Akshaya", "Fiamma"]
+    // },
     {
         name: 'Cyr Kostakis',
         shortName: "Cyr",
@@ -313,7 +323,7 @@ export const STUDENTS: Student[] = [
         year: "3rd",
         school: "Silverquill",
         jobs: [BARISTA].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        clubs: [DEAD_LANGUAGES, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [DEAD_LANGUAGES, PARTY, PCS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [COMMONS, BLISS_HALL, CONSULARIUM, DRAGONSBREATH].sort((a,b) => {return a.name.localeCompare(b.name)}),
         roommates: ["Worth", "Ciaran"],
         freshRoomies: ["Brynn", "Elowen"].sort(),
@@ -331,15 +341,22 @@ export const STUDENTS: Student[] = [
         name: 'Thijs Vann Dalen',
         shortName: "Thijs",
         pronouns: "He/Him",
+        appearance: {height: `6'`, eyes: "Blue", hair: "Blonde", other: ["Tan skin", "Young Republican"]},
         year: "3rd",
         school: "Silverquill",
         jobs: [],
-        clubs: [ENTREPRENEURS, DEBATE].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        frequents: [COMMONS].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [ENTREPRENEURS, DEBATE, PCS].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        frequents: [COMMONS, WHITERAVEN].sort((a,b) => {return a.name.localeCompare(b.name)}),
         roommates: ["Tomas", "Carrion"],
         freshRoomies: ["Petra", "Ciaran"].sort(),
         image: Thijs,
-        connections: [{name: "Hennie", relation: "Sister"}],
+        connections: [
+            {name: "Hennie", relation: "Irresoponsible little sister"},
+            {name: "Andy", relation: "The sister he would prefer to have, fellow hater, and good friend"},
+            {name: "Carrion", relation: "DLWFB who he had an explosive confrontation with last Masquerade"},
+            {name: "Entertain", relation: "Fucking"},
+            {name: "Felix", relation: "Has a largely one sided comically deep beef with"}
+        ],
         advisors: ["Caladrius", "Entertain"]
     },
     {
@@ -350,7 +367,7 @@ export const STUDENTS: Student[] = [
         year: "3rd",
         school: "Silverquill",
         jobs: [WAITER].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        clubs: [FINE_ARTS, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [FINE_ARTS, PARTY, PCS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [COMMONS, CONSULARIUM, TAVERN, ROSE_STAGE, WHITERAVEN].sort((a,b) => {return a.name.localeCompare(b.name)}),
         roommates: [],
         image: Felix,
@@ -377,7 +394,7 @@ export const STUDENTS: Student[] = [
         year: "3rd",
         school: "Witherbloom",
         jobs: [BARISTA, WAITER].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        clubs: [HORTICULTURE, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [HORTICULTURE, PARTY, PCS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [FENS, ROSE_STAGE].sort((a,b) => {return a.name.localeCompare(b.name)}),
         roommates: ["Sasha"],
         freshRoomies: ["Ray", "Sasha"].sort(),
@@ -410,7 +427,7 @@ export const STUDENTS: Student[] = [
         year: "3rd",
         school: "Prismari",
         jobs: [],
-        clubs: [FINE_ARTS, BAND, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [FINE_ARTS, HEAT_WAVE, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [],
         freshRoomies: ["Lux", "Shaw"].sort(),
         roommates: ["Shaw"],
@@ -420,40 +437,59 @@ export const STUDENTS: Student[] = [
         name: 'Elowen',
         shortName: "Elowen",
         pronouns: "She/Her",
+        appearance: {height: `5'6"`, eyes: "Grey", hair: "Grey", other: ["Silvery Grey feathers"]},
         year: "3rd",
         school: "Prismari",
         jobs: [RA_PRIS],
         clubs: [FINE_ARTS, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        frequents: [],
+        frequents: [ROSE_STAGE, TAVERN, STADIUM],
         freshRoomies: ["Brynn", "Cyr"].sort(),
         roommates: ["Grace", "Hennie"],
-        image: Elowen
+        image: Elowen,
+        connections: [
+            {name: "Zoey", relation: "Used to be part of her friend group, but they've kicked her out"},
+            {name: "Jasmine", relation: "The only one who hasn't completely done that"},
+            {name: ["Ray", "Shaw"], relation: "Better friends with them than with Pyre"},
+            {name: ["Hennie", "Grace"], relation: "Favorite underclassmen, cheer mentees, and her 'adopted little sisters'"}
+        ],
     },
     {
         name: 'Petra',
         shortName: "Petra",
         pronouns: "He/Him",
+        appearance: {height: `5'11"`, eyes: "Starry", hair: "Pale Blond"},
         year: "3rd",
         school: "Quandrix",
         jobs: [LABS, RA_QUAN],
         clubs: [DRAGONCHESS, BOOK_CLUB].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        frequents: [],
+        frequents: [SANCTUARY, CAFE, DORMS_QUAN, ARITHMODROME, MARIONNETTE_HALL],
         roommates: ["Arsene"],
         freshRoomies: ["Thijs", "Ciaran"].sort(),
-        image: Petra
+        image: Petra,
+        connections: [
+            {name: "Ray", relation: "Rowdy unlikely friend"},
+            {name: "Alexis", relation: "Cordial confidant"},
+            {name: "Elisa", relation: "Frequent annoyance of his"}
+        ]
     },
     {
         name: 'Arsene',
         shortName: "Arsene",
         pronouns: "He/They",
+        appearance: {height: `5'10"`, eyes: "Citrine", hair: "Long Black", other: ["Circlet Horns"]},
         year: "3rd",
         school: "Quandrix",
         jobs: [],
         clubs: [HORTICULTURE, BOOK_CLUB, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        frequents: [],
+        frequents: [CULTIVARIUM, DORMS_SILV, BIBLIOPLEX],
         roommates: ["Petra"],
         freshRoomies: ["Tomas", "Ace"].sort(),
-        image: Arsene
+        image: Arsene,
+        connections: [
+            {name: "Felix", relation: "Closest companion and sexually charged master"},
+            {name: ["Lux", "Cerise", "Sasha"], relation: "All 'run in the same circles"},
+            {name: "Ciaran", relation: "Technically owns him"}
+        ]
     },
     {
         name: 'Ciaran',
@@ -502,7 +538,7 @@ export const STUDENTS: Student[] = [
         year: "2nd",
         school: "Prismari",
         jobs: [BARISTA],
-        clubs: [SPARRING, CHEER, BOOK_CLUB].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [SPARRING, CHEER, BOOK_CLUB, PCS, PCS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [CAFE, FENS, STADIUM, CONSULARIUM, DORMS_PRIS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         freshRoomies: ["Worth", "Brilliance"].sort(),
         roommates: ["Hennie", "Elowen"],
@@ -529,7 +565,7 @@ export const STUDENTS: Student[] = [
         year: "2nd",
         school: "Prismari",
         jobs: [],
-        clubs: [FINE_ARTS, CHEER].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [FINE_ARTS, CHEER, PCS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [TAVERN, STADIUM].sort((a,b) => {return a.name.localeCompare(b.name)}),
         freshRoomies: ["Zephyr", "Shaw"].sort(),
         roommates: ["Grace", "Elowen"],
@@ -552,7 +588,7 @@ export const STUDENTS: Student[] = [
         year: "2nd",
         school: "Quandrix",
         jobs: [],
-        clubs: [MAGE_TOWER, BOOK_CLUB].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [MAGE_TOWER, BOOK_CLUB, PCS].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [CONSULARIUM, COMMONS, ARITHMODROME, STADIUM].sort((a,b) => {return a.name.localeCompare(b.name)}),
         freshRoomies: ["Zinnia"].sort(),
         roommates: ["Andy"],
@@ -566,19 +602,55 @@ export const STUDENTS: Student[] = [
         ]
     },
     {
-        name: 'Brilliance',
-        shortName: "Brilliance",
+        name: 'Andrea "Andy" Lebowitz',
+        shortName: "Andy",
+        pronouns: "She/Her",
+        appearance: {height: `6'`, hair: "Red Mane", eyes: "Dark", other: ["Glasses"]},
+        year: "2nd",
+        school: "Quandrix",
+        jobs: [LABS],
+        clubs: [DEBATE, STAR, PCS],
+        frequents: [COMMONS, BIBLIOPLEX, ARITHMODROME, TAVERN],
+        roommates: ["Jewel"],
+        freshRoomies: [],
+        image: Andy,
+        advisors: ["Aleksander", "Jianhua"],
+        connections: [
+            {name: "Thijs", relation: "Best friend in haterism, and only real friend on campus"},
+            {name: "Tomas", relation: "Tormentor and sexually charged enemy on the Star's writing staff"},
+            {name: "Jewel", relation: "Academic rival"},
+            "Her best friend and crush, you wouldn't know him, he doesn't go here"
+        ]
+    },
+    {
+        name: `Asteria "Teri" Pollux`,
+        shortName: "Teri",
         pronouns: "She/Her",
         year: "2nd",
         school: "Witherbloom",
         jobs: [],
-        clubs: [HORTICULTURE].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        frequents: [CULTIVARIUM, CAFE, TAVERN].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        roommates: ["Zinnia"],
-        freshRoomies: ["Grace", "Worth"].sort((a,b) => {return a.localeCompare(b)}),
-        image: Brilliance,
-        advisors: ["Arabella", "Rovina"]
+        clubs: [PCS],
+        frequents: [],
+        freshRoomies: [],
+        roommates: [],
+        image: Teri,
+        advisors: [],
+        connections: [],
     },
+    // {
+    //     name: 'Brilliance',
+    //     shortName: "Brilliance",
+    //     pronouns: "She/Her",
+    //     year: "2nd",
+    //     school: "Witherbloom",
+    //     jobs: [],
+    //     clubs: [HORTICULTURE].sort((a,b) => {return a.name.localeCompare(b.name)}),
+    //     frequents: [CULTIVARIUM, CAFE, TAVERN].sort((a,b) => {return a.name.localeCompare(b.name)}),
+    //     roommates: ["Zinnia"],
+    //     freshRoomies: ["Grace", "Worth"].sort((a,b) => {return a.localeCompare(b)}),
+    //     image: Brilliance,
+    //     advisors: ["Arabella", "Rovina"]
+    // },
     {
         name: 'Page',
         shortName: "Page",
@@ -599,7 +671,7 @@ export const STUDENTS: Student[] = [
         year: "2nd",
         school: "Prismari",
         jobs: [GROUNDS_DRAG],
-        clubs: [FINE_ARTS, SILKBALL, LIFTERS, BAND, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
+        clubs: [FINE_ARTS, SILKBALL, LIFTERS, HEAT_WAVE, PARTY].sort((a,b) => {return a.name.localeCompare(b.name)}),
         frequents: [],
         freshRoomies: ["Zephyr", "Hennie"].sort(),
         roommates: ["Ray"],
@@ -609,14 +681,19 @@ export const STUDENTS: Student[] = [
         name: 'Zephyr',
         shortName: "Zephyr",
         pronouns: "She/Her",
+        appearance: {height: `5'4"`, eyes: "Blue", hair: "Pale Blue Bob", other: ["Blue Skin", "Cloudy Vitiligo", "Glasses"]},
         year: "2nd",
         school: "Quandrix",
         jobs: [LABS, LIBRARIAN],
         clubs: [DEAD_LANGUAGES, DRAGONCHESS, BOOK_CLUB].sort((a,b) => {return a.name.localeCompare(b.name)}),
-        frequents: [],
+        frequents: [BIBLIOPLEX, CULTIVARIUM, DORMS_QUAN],
         roommates: ["Alexis"],
         freshRoomies: ["Shaw", "Hennie"].sort(),
-        image: Zephyr
+        image: Zephyr,
+        connections: [
+            {name: "Hennie", relation: "First year roommate, she thought her breakup was messy but tried to be quiet about it"},
+            {name: ["Grace", "Jewel", "Zinnia"], relation: "Second-year gal pals across houses"}
+        ]
     },
     {
         name: 'Worth',
@@ -660,27 +737,6 @@ export const STUDENTS: Student[] = [
         image: Cerise
     },
     {
-        name: 'Andrea "Andy" Lebowitz',
-        shortName: "Andy",
-        pronouns: "She/Her",
-        appearance: {height: `6'`, hair: "Red Mane", eyes: "Dark", other: ["Glasses"]},
-        year: "2nd",
-        school: "Quandrix",
-        jobs: [LABS],
-        clubs: [DEBATE, STAR],
-        frequents: [COMMONS, BIBLIOPLEX, ARITHMODROME, TAVERN],
-        roommates: ["Jewel"],
-        freshRoomies: [],
-        image: Andy,
-        advisors: ["Aleksander", "Jianhua"],
-        connections: [
-            {name: "Thijs", relation: "Best friend in haterism, and only real friend on campus"},
-            {name: "Tomas", relation: "Tormentor and sexually charged enemy on the Star's writing staff"},
-            {name: "Jewel", relation: "Academic rival"},
-            "Her best friend and crush, you wouldn't know him, he doesn't go here"
-        ]
-    },
-    {
         name: "Elisa",
         shortName: "Elisa",
         pronouns: "She/Her",
@@ -691,7 +747,7 @@ export const STUDENTS: Student[] = [
         frequents: [],
         roommates: [],
         image: Elisa
-    }
+    },
     // {
     //     name: 'Morgan Arell',
     //     shortName: "Morgan",
